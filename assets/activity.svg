@@ -1142,6 +1142,11 @@
 <polygon class="l2r" points="526.2,250.5 520.7,255.3 520.7,271.4 526.2,266.6"/>
 <polygon class="l2t" points="513.8,247.0 526.2,250.5 520.7,255.3 508.2,251.8"/>
 </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.30s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="568.8,266.0 581.1,269.6 581.1,272.6 568.8,269.0"/>
+<polygon class="l0r" points="586.7,264.8 581.1,269.6 581.1,272.6 586.7,267.8"/>
+<polygon class="l0t" points="574.4,261.2 586.7,264.8 581.1,269.6 568.8,266.0"/>
+</g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.17s" dur="0.45s" fill="freeze"/>
 <polygon class="l1l" points="485.7,254.8 498.2,258.3 498.2,273.0 485.7,269.4"/>
 <polygon class="l1r" points="503.8,253.5 498.2,258.3 498.2,273.0 503.8,268.2"/>
@@ -1161,6 +1166,11 @@
 <polygon class="l0l" points="501.2,270.8 513.7,274.4 513.7,277.4 501.2,273.8"/>
 <polygon class="l0r" points="519.2,269.6 513.7,274.4 513.7,277.4 519.2,272.6"/>
 <polygon class="l0t" points="506.8,266.0 519.2,269.6 513.7,274.4 501.2,270.8"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.30s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="561.8,272.0 574.1,275.6 574.1,278.6 561.8,275.0"/>
+<polygon class="l0r" points="579.7,270.8 574.1,275.6 574.1,278.6 579.7,273.8"/>
+<polygon class="l0t" points="567.4,267.2 579.7,270.8 574.1,275.6 561.8,272.0"/>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.27s" dur="0.45s" fill="freeze"/>
 <polygon class="l0l" points="539.2,273.6 551.7,277.2 551.7,280.2 539.2,276.6"/>
@@ -1185,9 +1195,9 @@
 <text class="t muted" x="760" y="132" font-size="11">longest streak</text>
 <rect x="576" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="590" y="204" font-size="30" font-weight="700">197</text>
-<text class="t muted" x="590" y="224" font-size="11">active days &#183; 85%</text>
+<text class="t muted" x="590" y="224" font-size="11">active days &#183; 84%</text>
 <rect x="746" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="760" y="204" font-size="30" font-weight="700">36</text>
 <text class="t muted" x="760" y="224" font-size="11">best day &#183; Apr 20</text>
-<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-01 23:51 UTC</text>
+<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-03 04:59 UTC</text>
 </svg>
