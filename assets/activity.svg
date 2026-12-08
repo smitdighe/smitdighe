@@ -1147,6 +1147,11 @@
 <polygon class="l0r" points="548.8,262.0 543.2,266.8 543.2,269.8 548.8,265.0"/>
 <polygon class="l0t" points="536.3,258.4 548.8,262.0 543.2,266.8 530.8,263.2"/>
 </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.34s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="591.3,264.4 603.6,268.0 603.6,271.0 591.3,267.4"/>
+<polygon class="l0r" points="609.2,263.2 603.6,268.0 603.6,271.0 609.2,266.2"/>
+<polygon class="l0t" points="596.9,259.6 609.2,263.2 603.6,268.0 591.3,264.4"/>
+</g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur="0.45s" fill="freeze"/>
 <polygon class="l2l" points="508.2,251.8 520.7,255.3 520.7,271.4 508.2,267.8"/>
 <polygon class="l2r" points="526.2,250.5 520.7,255.3 520.7,271.4 526.2,266.6"/>
@@ -1215,9 +1220,9 @@
 <text class="t muted" x="760" y="132" font-size="11">longest streak</text>
 <rect x="576" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="590" y="204" font-size="30" font-weight="700">197</text>
-<text class="t muted" x="590" y="224" font-size="11">active days &#183; 83%</text>
+<text class="t muted" x="590" y="224" font-size="11">active days &#183; 82%</text>
 <rect x="746" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="760" y="204" font-size="30" font-weight="700">36</text>
 <text class="t muted" x="760" y="224" font-size="11">best day &#183; Apr 20</text>
-<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-07 16:58 UTC</text>
+<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-08 16:41 UTC</text>
 </svg>
