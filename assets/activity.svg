@@ -1102,6 +1102,11 @@
 <polygon class="l2r" points="495.3,241.7 489.7,246.5 489.7,262.6 495.3,257.8"/>
 <polygon class="l2t" points="482.8,238.2 495.3,241.7 489.7,246.5 477.2,243.0"/>
 </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.38s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="620.8,256.8 633.1,260.4 633.1,263.4 620.8,259.8"/>
+<polygon class="l0r" points="638.7,255.6 633.1,260.4 633.1,263.4 638.7,258.6"/>
+<polygon class="l0t" points="626.4,252.0 638.7,255.6 633.1,260.4 620.8,256.8"/>
+</g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.24s" dur="0.45s" fill="freeze"/>
 <polygon class="l1l" points="537.8,247.1 550.2,250.7 550.2,263.8 537.8,260.2"/>
 <polygon class="l1r" points="555.8,245.9 550.2,250.7 550.2,263.8 555.8,259.0"/>
@@ -1244,5 +1249,5 @@
 <rect x="746" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="760" y="204" font-size="30" font-weight="700">36</text>
 <text class="t muted" x="760" y="224" font-size="11">best day &#183; Apr 20</text>
-<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-12 20:43 UTC</text>
+<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-13 19:54 UTC</text>
 </svg>
