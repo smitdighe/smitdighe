@@ -1182,6 +1182,11 @@
 <polygon class="l1r" points="564.2,260.5 558.7,265.3 558.7,274.2 564.2,269.4"/>
 <polygon class="l1t" points="551.8,257.0 564.2,260.5 558.7,265.3 546.2,261.8"/>
 </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.38s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="606.8,268.8 619.1,272.4 619.1,275.4 606.8,271.8"/>
+<polygon class="l0r" points="624.7,267.6 619.1,272.4 619.1,275.4 624.7,270.6"/>
+<polygon class="l0t" points="612.4,264.0 624.7,267.6 619.1,272.4 606.8,268.8"/>
+</g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.24s" dur="0.45s" fill="freeze"/>
 <polygon class="l1l" points="523.8,259.1 536.2,262.7 536.2,275.8 523.8,272.2"/>
 <polygon class="l1r" points="541.8,257.9 536.2,262.7 536.2,275.8 541.8,271.0"/>
@@ -1206,6 +1211,11 @@
 <polygon class="l0l" points="539.2,273.6 551.7,277.2 551.7,280.2 539.2,276.6"/>
 <polygon class="l0r" points="557.2,272.4 551.7,277.2 551.7,280.2 557.2,275.4"/>
 <polygon class="l0t" points="544.8,268.8 557.2,272.4 551.7,277.2 539.2,273.6"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.38s" dur="0.45s" fill="freeze"/>
+<polygon class="l0l" points="599.8,274.8 612.1,278.4 612.1,281.4 599.8,277.8"/>
+<polygon class="l0r" points="617.7,273.6 612.1,278.4 612.1,281.4 617.7,276.6"/>
+<polygon class="l0t" points="605.4,270.0 617.7,273.6 612.1,278.4 599.8,274.8"/>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.24s" dur="0.45s" fill="freeze"/>
 <polygon class="l1l" points="516.8,265.1 529.2,268.7 529.2,281.8 516.8,278.2"/>
@@ -1254,5 +1264,5 @@
 <rect x="746" y="174" width="3" height="40" rx="1.5" fill="#FF7B54" opacity="0.45"/>
 <text class="t fg" x="760" y="204" font-size="30" font-weight="700">36</text>
 <text class="t muted" x="760" y="224" font-size="11">best day &#183; Apr 20</text>
-<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-14 22:36 UTC</text>
+<text class="t muted" x="876" y="258" font-size="10" text-anchor="end">generated 2026-12-16 01:09 UTC</text>
 </svg>
